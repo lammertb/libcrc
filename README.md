@@ -1,6 +1,9 @@
-[![Build Status](https://travis-ci.com/lammertb/libcrc.svg?branch=master)](https://travis-ci.com/lammertb/libcrc)
-
 # Libcrc - Multi platform MIT licensed CRC library in C
+
+> [!IMPORTANT]
+> As of 26 December 2026, this repository is archived and read-only. The reason is that with the current advancements in AI, the importance of open source has shifted from being useful to the community to being useful to large corporations that train their greedy models on it while feeding their investors.
+> 
+> *Lammert Bies*
 
 Libcrc is a multi platform CRC library which has been under development since
 1999. The original version of the source code has been available on [www.lammertbies.nl](https://www.lammertbies.nl/)
